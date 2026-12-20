@@ -1,71 +1,21 @@
 {
-  "updatedAt": "2026-12-19T07:24:23.078Z",
-  "totalCount": 13,
+  "updatedAt": "2026-12-20T07:32:53.127Z",
+  "totalCount": 3,
   "pets": {
-    "阿米樱": {
-      "name": "阿米樱",
-      "slug": "阿米樱",
-      "wikiTitle": "阿米樱"
-    },
     "阿布": {
       "name": "阿布",
       "slug": "阿布",
       "wikiTitle": "阿布"
     },
+    "阿米樱": {
+      "name": "阿米樱",
+      "slug": "阿米樱",
+      "wikiTitle": "阿米樱"
+    },
     "阿米亚特": {
       "name": "阿米亚特",
       "slug": "阿米亚特",
       "wikiTitle": "阿米亚特"
-    },
-    "针叶巡林": {
-      "name": "针叶巡林",
-      "slug": "针叶巡林",
-      "wikiTitle": "针叶巡林"
-    },
-    "秩序鱿墨": {
-      "name": "秩序鱿墨",
-      "slug": "秩序鱿墨",
-      "wikiTitle": "秩序鱿墨"
-    },
-    "治愈兔": {
-      "name": "治愈兔",
-      "slug": "治愈兔",
-      "wikiTitle": "治愈兔"
-    },
-    "紫蔓宝宝": {
-      "name": "紫蔓宝宝",
-      "slug": "紫蔓宝宝",
-      "wikiTitle": "紫蔓宝宝"
-    },
-    "锥尾羊": {
-      "name": "锥尾羊",
-      "slug": "锥尾羊",
-      "wikiTitle": "锥尾羊"
-    },
-    "紫翎鹰": {
-      "name": "紫翎鹰",
-      "slug": "紫翎鹰",
-      "wikiTitle": "紫翎鹰"
-    },
-    "紫蔓祭祀": {
-      "name": "紫蔓祭祀",
-      "slug": "紫蔓祭祀",
-      "wikiTitle": "紫蔓祭祀"
-    },
-    "钻地小子": {
-      "name": "钻地小子",
-      "slug": "钻地小子",
-      "wikiTitle": "钻地小子"
-    },
-    "紫夜": {
-      "name": "紫夜",
-      "slug": "紫夜",
-      "wikiTitle": "紫夜"
-    },
-    "钻石蜗": {
-      "name": "钻石蜗",
-      "slug": "钻石蜗",
-      "wikiTitle": "钻石蜗"
     }
   }
 }
